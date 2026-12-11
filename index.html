@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wideload – Heavy Haul Routes</title>
+<meta name="description" content="Wideload reads your oversize/overweight permit and shows the permitted route on a map. For heavy haul and oversize load drivers in the US.">
+<style>
+  :root{
+    --ink:#14181f; --muted:#556070; --line:#e3e6eb; --bg:#f6f7f9; --card:#fff;
+    --accent:#f2a900; --accent-ink:#1b1400; --dark:#11161d;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,system-ui,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+  a{color:inherit}
+  .wrap{max-width:960px;margin:0 auto;padding:0 20px}
+  header{background:var(--dark);color:#fff}
+  nav{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+  .brand{font-weight:800;font-size:20px;letter-spacing:.5px;text-decoration:none}
+  .brand span{color:var(--accent)}
+  nav .links a{color:#c9d1dc;text-decoration:none;margin-left:20px;font-size:15px}
+  nav .links a:hover{color:#fff}
+  .hero{padding:56px 0 72px}
+  .hero h1{font-size:clamp(32px,5vw,48px);line-height:1.1;margin:0 0 16px;max-width:680px}
+  .hero p{font-size:19px;color:#c9d1dc;max-width:620px;margin:0 0 28px}
+  .stripe{height:10px;background:repeating-linear-gradient(135deg,var(--accent) 0 22px,var(--dark) 22px 44px)}
+  .btn{display:inline-block;background:var(--accent);color:var(--accent-ink);font-weight:700;padding:13px 22px;border-radius:8px;text-decoration:none}
+  .note{display:block;margin-top:12px;font-size:14px;color:#9aa5b4}
+  section{padding:56px 0}
+  h2{font-size:28px;margin:0 0 8px}
+  .lead{color:var(--muted);margin:0 0 28px;max-width:640px}
+  .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}
+  .card h3{margin:0 0 6px;font-size:18px}
+  .card p{margin:0;color:var(--muted)}
+  .step{font-weight:800;color:var(--accent);font-size:14px;letter-spacing:1px}
+  .plans{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));max-width:640px}
+  .plan{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:26px}
+  .plan.best{border:2px solid var(--accent)}
+  .plan .tag{display:inline-block;background:var(--accent);color:var(--accent-ink);font-size:12px;font-weight:700;padding:3px 9px;border-radius:99px;margin-bottom:8px}
+  .price{font-size:36px;font-weight:800}
+  .price small{font-size:16px;font-weight:500;color:var(--muted)}
+  ul.fine{color:var(--muted);padding-left:20px;margin:24px 0 0;max-width:640px}
+  ul.fine li{margin:6px 0}
+  .contact{background:var(--card);border-top:1px solid var(--line)}
+  footer{background:var(--dark);color:#9aa5b4;font-size:14px;padding:28px 0}
+  footer .row{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between}
+  footer a{color:#c9d1dc}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="#"><span>WIDE</span>LOAD</a>
+      <div class="links">
+        <a href="#how">How it works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+    <div class="hero">
+      <h1>Your oversize permit, turned into a route on the map.</h1>
+      <p>Wideload is an oversize permit reader and route builder for heavy haul drivers. Upload the
+        permit you got from the state, and Wideload draws the exact permitted route so you can follow it.</p>
+      <a class="btn" href="#pricing">First month free</a>
+      <span class="note">Coming soon to the App Store and Google Play. Available in the United States.</span>
+    </div>
+  </div>
+  <div class="stripe"></div>
+</header>
+
+<main>
+  <section id="how">
+    <div class="wrap">
+      <h2>How it works</h2>
+      <p class="lead">No more reading turn lists line by line at the truck stop.</p>
+      <div class="grid">
+        <div class="card"><div class="step">STEP 1</div><h3>Upload your permit</h3>
+          <p>Add the oversize/overweight permit PDF from the state permit office.</p></div>
+        <div class="card"><div class="step">STEP 2</div><h3>See the permitted route</h3>
+          <p>Wideload reads the route from the permit and draws it on the map, road by road.</p></div>
+        <div class="card"><div class="step">STEP 3</div><h3>Stay on route</h3>
+          <p>Follow the route while you drive and get an alert if you leave it.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing" style="background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <h2>Pricing</h2>
+      <p class="lead">Every new account gets its first month free. One plan, everything included.</p>
+      <div class="plans">
+        <div class="plan">
+          <h3 style="margin:0 0 6px">Monthly</h3>
+          <div class="price">$9.99 <small>/ month</small></div>
+        </div>
+        <div class="plan best">
+          <span class="tag">2 months free</span>
+          <h3 style="margin:0 0 6px">Yearly</h3>
+          <div class="price">$99.99 <small>/ year</small></div>
+        </div>
+      </div>
+      <ul class="fine">
+        <li>Prices in US dollars. Sales tax is added at checkout where it applies.</li>
+        <li>Subscriptions renew automatically until you cancel. Cancel any time in the app under
+          Payment &rarr; Manage subscription; you keep access until the end of the period you paid for.</li>
+        <li>Payments are processed securely by Stripe. Refunds follow our <a href="https://map-server-251z.onrender.com/terms">Terms of Service</a>.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <p class="lead">Questions about the app, your account or billing? Email us and we'll get back to you.</p>
+      <!-- TODO: replace with Marvin's support Gmail before publishing (see README.md) -->
+      <p style="font-size:18px;margin:0"><strong>Email:</strong> <a href="mailto:SUPPORT_EMAIL">SUPPORT_EMAIL</a></p>
+      <p style="margin:6px 0 0;color:var(--muted)">Marvin Parramore &middot; Oklahoma, USA</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap row">
+    <span>&copy; 2026 Marvin Parramore. Wideload.</span>
+    <span>
+      <a href="https://map-server-251z.onrender.com/terms">Terms of Service</a> &nbsp;&middot;&nbsp;
+      <a href="https://map-server-251z.onrender.com/privacy">Privacy Policy</a>
+    </span>
+  </div>
+</footer>
+
+</body>
+</html>
